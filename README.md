@@ -9,7 +9,8 @@ Read your script out loud and it scrolls as you speak. Pause, and it waits. Ad l
 
 [**Try it in your browser**](https://teleprompterapplication.com/app) ·
 [Android](https://play.google.com/store/apps/details?id=com.teleprompterapplication) ·
-[Mac](https://teleprompterapplication.com/mac) ·
+[iPhone and iPad](https://apps.apple.com/app/id6847966490) ·
+[Mac (Intel)](https://downloads.teleprompterapplication.com/mac/latest/Prompter-mac-intel.dmg) ·
 [Website](https://teleprompterapplication.com)
 
 <br>
@@ -20,14 +21,15 @@ Read your script out loud and it scrolls as you speak. Pause, and it waits. Ad l
 
 ## Download
 
-| Platform | Status | Get it |
+| Platform | Download | Status |
 |---|---|---|
-| 🌐 **Web** (Chrome, Edge, Safari) | ✅ Available | [Open the online teleprompter](https://teleprompterapplication.com/app): nothing to install, no sign up |
-| 🤖 **Android** (phones, tablets, foldables) | ✅ Available | [Google Play](https://play.google.com/store/apps/details?id=com.teleprompterapplication) |
-| 🍎 **Mac** (macOS 11 or later) | ✅ Available, Intel | [Download for Mac](https://teleprompterapplication.com/mac). Apple Silicon build coming soon |
-| 📱 **iPhone and iPad** | 🔜 Coming soon | [teleprompterapplication.com](https://teleprompterapplication.com) |
-| 🪟 **Windows** | 🔜 Coming soon | Microsoft Store |
-| 🐧 **Linux** | 🔜 Coming soon | |
+| 🌐 **Web** (Chrome, Edge, Safari) | [**Open the online teleprompter**](https://teleprompterapplication.com/app) | ✅ Available: nothing to install, no sign up |
+| 🤖 **Android** (phones, tablets, foldables) | [**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.teleprompterapplication) | ✅ Available |
+| 📱 **iPhone and iPad** | [**Download on the App Store**](https://apps.apple.com/app/id6847966490) | 🔜 Coming soon, the link works once it is released |
+| 🍎 **Mac, Intel** (macOS 11 or later) | [**Download .dmg**](https://downloads.teleprompterapplication.com/mac/latest/Prompter-mac-intel.dmg) | ✅ Available, signed and notarized by Apple, updates itself |
+| 🍎 **Mac, Apple Silicon** (M1 and later) | [**Download .dmg**](https://downloads.teleprompterapplication.com/mac/latest/Prompter-mac-apple-silicon.dmg) | 🔜 Coming very soon |
+| 🪟 **Windows 10 and 11** | Microsoft Store | 🔜 Coming soon |
+| 🐧 **Linux** | | 🔜 Coming soon |
 
 All versions are free. No account, no ads, no watermark.
 
