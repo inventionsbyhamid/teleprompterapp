@@ -10,6 +10,7 @@ Read your script out loud and it scrolls as you speak. Pause, and it waits. Ad l
 [**Try it in your browser**](https://teleprompterapplication.com/app) ·
 [Android](https://play.google.com/store/apps/details?id=com.teleprompterapplication) ·
 [iPhone and iPad](https://apps.apple.com/app/id6847966490) ·
+[Mac (Apple Silicon)](https://downloads.teleprompterapplication.com/mac/latest/Prompter-mac-apple-silicon.dmg) ·
 [Mac (Intel)](https://downloads.teleprompterapplication.com/mac/latest/Prompter-mac-intel.dmg) ·
 [Website](https://teleprompterapplication.com)
 
@@ -27,7 +28,7 @@ Read your script out loud and it scrolls as you speak. Pause, and it waits. Ad l
 | 🤖 **Android** (phones, tablets, foldables) | [**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.teleprompterapplication) | ✅ Available |
 | 📱 **iPhone and iPad** | [**Download on the App Store**](https://apps.apple.com/app/id6847966490) | 🔜 Coming soon, the link works once it is released |
 | 🍎 **Mac, Intel** (macOS 11 or later) | [**Download .dmg**](https://downloads.teleprompterapplication.com/mac/latest/Prompter-mac-intel.dmg) | ✅ Available, signed and notarized by Apple, updates itself |
-| 🍎 **Mac, Apple Silicon** (M1 and later) | [**Download .dmg**](https://downloads.teleprompterapplication.com/mac/latest/Prompter-mac-apple-silicon.dmg) | 🔜 Coming very soon |
+| 🍎 **Mac, Apple Silicon** (M1 and later) | [**Download .dmg**](https://downloads.teleprompterapplication.com/mac/latest/Prompter-mac-apple-silicon.dmg) | ✅ Available, signed and notarized by Apple, updates itself |
 | 🪟 **Windows 10 and 11** | Microsoft Store | 🔜 Coming soon |
 | 🐧 **Linux** | | 🔜 Coming soon |
 
