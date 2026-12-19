@@ -125,8 +125,3 @@ YouTube videos and vlogs, social clips, online courses, presentations, speeches,
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue](../../issues) or write to [support@teleprompterapplication.com](mailto:support@teleprompterapplication.com).
-
----
-
-<sub>This repository holds the README and images for Prompter. The app's source code is not public. © Prompter. All rights reserved.</sub>
